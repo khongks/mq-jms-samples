@@ -1,0 +1,37 @@
+{
+  "channel": [
+    {
+      "name": "DEV.APP.SVRCONN",
+      "clientConnection": {
+        "connection": [
+          {
+            "host": "mq-rtp-svr1.example.com",
+            "port": 1414
+          },
+          {
+            "host": "mq-rtp-svr2.example.com",
+            "port": 1414
+          },
+          {
+            "host": "mq-rtp-svr3.example.com",
+            "port": 1414
+          },
+          {
+            "host": "mq-svl-svr1.example.com",
+            "port": 1414
+          },
+          {
+            "host": "mq-svl-svr2.example.com",
+            "port": 1414
+          },
+          {
+            "host": "mq-svl-svr3.example.com",
+            "port": 1414
+          }
+        ],
+        "queueManager": "DEMO"
+      },
+      "type": "clientConnection"
+    }
+  ]
+}
